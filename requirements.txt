@@ -1,0 +1,8 @@
+fastapi[all]
+uvicorn
+python-dotenv
+pydantic
+python-multipart
+transformers
+torch
+PyPDF2
