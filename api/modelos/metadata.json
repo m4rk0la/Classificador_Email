@@ -1,0 +1,8 @@
+{
+  "data_treinamento": "2025-10-02 19:37:56",
+  "acuracia_treino": 1.0,
+  "acuracia_teste": 0.75,
+  "total_exemplos": 40,
+  "exemplos_treino": 32,
+  "exemplos_teste": 8
+}

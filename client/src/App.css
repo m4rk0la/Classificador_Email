@@ -1,0 +1,200 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card-header {
+  background-color: #383838 !important;
+  border-color: #404040;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .form-control {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-control:focus {
+  background-color: #2d2d2d;
+  border-color: #0d6efd;
+  color: #e0e0e0;
+}
+
+body.dark-mode .btn-outline-primary {
+  color: #6ea8fe;
+  border-color: #6ea8fe;
+}
+
+body.dark-mode .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+body.dark-mode .list-group-item {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+body.dark-mode .list-group-item-action:hover {
+  background-color: #383838;
+}
+
+body.dark-mode .bg-light {
+  background-color: #2d2d2d !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .text-muted {
+  color: #adb5bd !important;
+}
+
+body.dark-mode .border {
+  border-color: #404040 !important;
+}
+
+body.dark-mode .alert-info {
+  background-color: #1a3a52;
+  border-color: #2a5a7a;
+  color: #b8daff;
+}
+
+body.dark-mode .nav-tabs {
+  border-bottom-color: #404040;
+}
+
+body.dark-mode .nav-tabs .nav-link {
+  color: #adb5bd;
+  border-color: transparent;
+}
+
+body.dark-mode .nav-tabs .nav-link:hover {
+  border-color: #404040 #404040 transparent;
+  color: #e0e0e0;
+}
+
+body.dark-mode .nav-tabs .nav-link.active {
+  background-color: #2d2d2d;
+  border-color: #404040 #404040 #2d2d2d;
+  color: #e0e0e0;
+}
+
+body.dark-mode .modal-content {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+}
+
+body.dark-mode .modal-header {
+  border-bottom-color: #404040;
+}
+
+body.dark-mode .modal-footer {
+  border-top-color: #404040;
+}
+
+body.dark-mode .border-top {
+  border-top-color: #404040 !important;
+}
+
+/* Animações suaves */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+body.dark-mode .card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Estilo para badges */
+.badge {
+  transition: transform 0.2s ease;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+}
+
+/* Loading spinner customizado */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.15em;
+}
+
+/* Responsividade aprimorada */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding: 1rem;
+  }
+  
+  .display-4 {
+    font-size: 2rem;
+  }
+}
+
+.container { max-width: 800px; margin: 40px auto; padding: 20px; }
+.form-group textarea { width: 100%; margin-bottom: 10px; padding: 10px; border: 1px solid #ccc; }
+.form-group button { padding: 10px 20px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+.alert { padding: 10px; margin-top: 15px; border-radius: 4px; }
+.error { background-color: #fdd; color: #d00; border: 1px solid #d00; }
+.result-box { margin-top: 20px; border: 1px solid #ddd; padding: 20px; border-radius: 5px; }
+.category { font-weight: bold; padding: 3px 8px; border-radius: 3px; }
+.produtivo { color: white; background-color: #28a745; }
+.improdutivo { color: white; background-color: #ffc107; }
+.suggested-response { margin-top: 10px; padding: 15px; background-color: #f8f9fa; border-left: 5px solid #007bff; }

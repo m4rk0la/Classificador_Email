@@ -1,0 +1,16 @@
+[
+  {
+    "texto_email": "boa noite! agradeço muito pelo atendimento! att, lucas",
+    "categoria_original": "Improdutivo",
+    "categoria_correta": "Produtivo",
+    "comentario": "Apesar do agradecimento no começo do email, pelo final ele é produtivo.",
+    "timestamp": "2025-10-02T22:52:30.117Z"
+  },
+  {
+    "texto_email": "Prezados,\n\nGostaria de solicitar informações sobre o status do meu investimento na conta 12345.\nPreciso urgentemente dessas informações para uma reunião amanhã.\n\nAguardo retorno.\nObrigado.\n\nJoão Silva",
+    "categoria_original": "Produtivo",
+    "categoria_correta": "Improdutivo",
+    "comentario": "",
+    "timestamp": "2025-10-06T19:00:27.260Z"
+  }
+]
